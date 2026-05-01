@@ -1,12 +1,3 @@
-# Most Active Cookie
-
-Command-line program that prints the most active cookie or cookies for a UTC date.
-
-## Requirements
-
-- Python 3.11+
-- Standard library only
-
 ## Usage
 
 ```sh
